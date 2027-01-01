@@ -222,3 +222,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Jupyter Notebook / JupyterLab
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# JupyterLab workspace settings
+.jupyter/
+
+# Jupyter runtime files
+.jupyter_runtime/
+runtime/
+
+# Jupyter temporary files
+*.nbtmp
