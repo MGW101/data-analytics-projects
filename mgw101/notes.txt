@@ -1,5 +1,0 @@
-PANDAS => (full form) Panel Data / Python Data Analysis
-
-Introduction to Pandas
-
-Pandas is a Python package providing fast, flexible and expressive data 
