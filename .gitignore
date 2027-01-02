@@ -236,3 +236,6 @@ runtime/
 
 # Jupyter temporary files
 *.nbtmp
+
+# LibreOffice temporary lock files
+.~lock.*#
