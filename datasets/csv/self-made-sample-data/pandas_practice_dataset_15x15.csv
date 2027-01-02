@@ -1,0 +1,16 @@
+Employee_ID,Name,Age,Gender,City,Department,Job_Title,Salary,Bonus,Join_Date,Experience_Years,Performance_Rating,Projects_Completed,Remote_Worker,Email
+E001,Aarav Sharma,28,Male,Delhi,IT,Developer,65000,5000,2022-03-15,5,4.2,12,True,aarav.sharma@example.com
+E002,Priya Verma,34,Female,Mumbai,HR,HR Manager,82000,,2019-07-01,10,4.5,8,False,priya.verma@example.com
+E003,Rohan Gupta,,Male,Bengaluru,IT,Data Analyst,58000,3500,2023-01-10,3,3.8,7,True,rohan.gupta@example.com
+E004,Sneha Iyer,41,Female,Chennai,Finance,Finance Manager,115000,12000,2015-11-23,17,4.7,21,False,
+E005,Vikram Singh,30,Male,,Sales,Sales Executive,48000,6000,2021-05-18,6,,15,False,vikram.singh@example.com
+E006,Ananya Das,26,Female,Kolkata,Marketing,Content Writer,42000,2000,2024-02-05,2,3.6,,True,ananya.das@example.com
+E007,Karan Mehta,38,Male,Pune,IT,Team Lead,,9000,2017-09-12,13,4.4,19,True,karan.mehta@example.com
+E008,Neha Joshi,29,,Delhi,HR,Recruiter,45000,2500,2022-08-29,4,3.9,10,False,neha.joshi@example.com
+E009,Arjun Nair,45,Male,Bengaluru,Finance,Accountant,76000,,2014-04-07,20,4.1,25,False,arjun.nair@example.com
+E010,Pooja Reddy,32,Female,Hyderabad,,Marketing Manager,88000,8000,,9,4.6,14,True,pooja.reddy@example.com
+E011,Rahul Yadav,27,Male,Meerut,Sales,Sales Executive,46000,4000,2023-06-19,,3.4,9,False,rahul.yadav@example.com
+E012,Ishita Kapoor,36,Female,Mumbai,IT,,95000,7500,2018-12-03,12,4.8,18,True,ishita.kapoor@example.com
+E013,Manish Tiwari,,Male,Lucknow,Marketing,SEO Specialist,52000,,2021-10-25,5,,11,,manish.tiwari@example.com
+E014,Divya Menon,31,Female,,Finance,Financial Analyst,72000,5500,2020-03-30,8,4.0,13,True,divya.menon@example.com
+E015,Sameer Khan,39,Male,Jaipur,Sales,Sales Manager,,11000,2016-08-16,15,4.3,,False,
